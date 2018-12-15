@@ -1,3 +1,5 @@
+
+***
 ## Social connections & interactions
 
 ### Wen-Yuan Zhu, Wen-Chih Peng, Ling-Jyh Chen, Kai Zheng, and Xiaofang Zhou. Modeling User Mobility for Location Promotion in Location-based Social Networks. Proc. fo ACM KDD, 2015.
@@ -79,7 +81,7 @@ Momo有两个主要特点：一是discovery feature，Momo有典型的社交网�
 4. 前15%的位置或用户有高degree centrality能在3天内reach50%多的用户，为之后的内容分享和广告宣传提供参考
 5. 位置排名很稳定，用户排名不稳定，用户有稳定的行为模式。
 6. 在已经流行的位置形成新的社区的可能性高。
-**Section 4**描述用户mobility特点，基于位置的状态更新，working set是那些至少属于一个社区并且至少有一条状态更新的用户。观察到Spatial distance, diversity, co-location这些特征都可以用来区分community members和non-members。
+> **Section 4**描述用户mobility特点，基于位置的状态更新，working set是那些至少属于一个社区并且至少有一条状态更新的用户。观察到Spatial distance, diversity, co-location这些特征都可以用来区分community members和non-members。
 **Section 5**用上述特征来预测一个用户是否为community member。
 
 
