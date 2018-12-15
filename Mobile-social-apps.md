@@ -42,12 +42,12 @@
 > **main contributions:**
 > 1. 普通用户和企业之间都存在交易图，并且各自具有显著的特点
 > 2. Venmo用户在交易图中形成异常密集的社区，使用k-core分解，结果发现Venmo交易社区与所有可用的用户交互数据集(Twitter retweets, Facebook messages)相似或更紧密。
-> 3. 对社区属性分析得到结论，许多社区都是完全围绕单一交易类型(如租金等)进行交易的群体。其中一些群是暂时的，一旦特定的活动结束，用户就会休眠。这表明Venmo被许多人用作特定应用程序驱动的实用工具，而不是社会支付网络。\
+> 3. 对社区属性分析得到结论，许多社区都是完全围绕单一交易类型(如租金等)进行交易的群体。其中一些群是暂时的，一旦特定的活动结束，用户就会休眠。这表明Venmo被许多人用作特定应用程序驱动的实用工具，而不是社会支付网络。
 
-从transaction & social graphs、users & communities、payment types & dynamics三个方面进行研究分析得出结论：\
-Venmo的交易图提供了强烈的现实世界友谊的紧密表示，与传统在线社交网络的交互图相比，它具有更高的聚类效果和更高的互惠性。\
-venmo交易存在于朋友和陌生人之间。这两种类型的交易显示了完全不同的图形属性，这些属性在分析整个交易时是隐藏的。\
-可以通过集群和社区检测来识别不同的用户类别。
+> 从transaction & social graphs、users & communities、payment types & dynamics三个方面进行研究分析得出**结论**：
+> 1. Venmo的交易图提供了强烈的现实世界友谊的紧密表示，与传统在线社交网络的交互图相比，它具有更高的聚类效果和更高的互惠性。
+> 2. venmo交易存在于朋友和陌生人之间。这两种类型的交易显示了完全不同的图形属性，这些属性在分析整个交易时是隐藏的。
+> 3. 可以通过集群和社区检测来识别不同的用户类别。
 
 ### Gang Wang, Bolun Wang, Tianyi Wang, Ana Nika, Haitao Zheng, Ben Y. Zhao. Whispers in the Dark: Analysis of an Anonymous Social Network. Proceedings of ACM SIGCOMM Internet Measurement Conference (IMC),2014.
 >-本文是对匿名社交网络的分析，主要分析的app是Whisper，研究匿名性和缺乏社会联系性对用户行为的影响。\
@@ -81,6 +81,7 @@ Whisper network中的whisper指将用户文本的关键字放在一张背景图�
 > Momo有两个主要特点：一是discovery feature，Momo有典型的社交网络的功能（即时通信和状态更新），当用户使用Momo时，能发现一个附近使用者的列表，附近的人也能看到该用户的位置和状态。二是Momo可以创建基于位置的社区，同一社区的人必须至少一次去过同一个特定的location。
 
 > 数据集分为两个，Updates和Communities datasets，Table 1是两个数据集的主要特征。Fig 1是在数据收集结束时期社区数量的全球分布图，Fig 2是每天社区数目增长的一个图。Fig 3a是每天社区生成的模式，每天晚9点到12点是peak，周六周日相对较少。Fig 3b是社区规模的PDF和CDF图，80%的社区规模小于20人（社区要扩大需要社区内成员频繁的联系）。
+
 > **Section 3 描述Momo的社交结构，main contributions：**
 > 1. 由于社区成员的限制和这个应用本身的社交发现功能，用户往往只加入到当地社区。所以与其他的社区网络相比Momo的社区数量少。而且，小城市用户的联系比大城市更紧密。
 > 2. LBSD用户有规律地访问一组有限的位置，momo社区成员比不在社区中的用户要活跃。
@@ -104,11 +105,11 @@ Whisper network中的whisper指将用户文本的关键字放在一张背景图�
 > 2. Secondly, could we freely track a particular user within a reasonably short time period?能否在一段短时间内定位到特定的用户？\
 两个问题进研究的答案都是“yes”
 
-> Findings：
+> **Findings**：
 > 1. An attacker could perform a range-free, involuntary user localization attack with high localization accuracy.
 > 2. Furthermore, it can successfully establish very accurate user location proﬁle.
 
-> Contributions：
+> **Contributions**：
 > 1. 提出了attacks模型，可以攻击现有的LBSN apps
 > 2. develop an automated user location tracking system and test it on leading LBSNs including Wechat, Skout, and Momo.
 > 3. develop a framework that explores a grid reference system and location classiﬁcations to mitigate the attacks.
@@ -251,15 +252,15 @@ Fig 2显示了不同类别的venues中的checkin数量分布，Fig 3表明the nu
 > 本文提出利用mobile user trajectory来建立spatial network不足够来构建真正的place network in urbans，提出除了空间特征，还需要考虑网络的拓扑性质和时间动态性。本文的工作分三步：第一步是分析place network growth和时间动态性的pattern，第二步是分析place network的拓扑性质，第三步建立一个新的gravity model（DynamicGravity）来预测未来的place network。\
 利用的数据集是Foursquare（a LBSN）的longitudinal dataset。
 
-> Place network growth and temporal pattern analysis（section 2）：\
+> **Place network growth and temporal pattern analysis（section 2）**：\
 Network pattern——有向图G：节点代表城市，边代表一个用户直接从城市i到城市j，transition发生次数代表权值。Egde的数量超线性增长与node的数量（Fig 2）\
 Temporal dynamics——随着时间network中新增place概率减少（Fig 3），新边出现的概率比较平稳（Fig 4），边的寿命减少（Fig 5），边存在的概率与边的权值关系密切（Fig 6），新节点出现的概率平稳基本很少（Fig 7），节点的寿命逐渐减少（Fig 8）。\
 Place network与social network不同在于links是短暂的，同时说明在考虑预测model的时候要考虑时间动态性。
 
-> Topological properties of place networks（section 3）：\
+> **Topological properties of place networks（section 3）**：\
 考虑network heterogeneity，节点的度Place network与social network一样呈重尾分布（Fig 9），Fig 11表明了城市的基本要求：食物和交通。考虑triadic closure和small-world property，Place network与social network也相似，也是small-world。同时Place network类似于web graph，从assortativity来看。
 
-> A new gravity model for link prediction In place networks（section 4）：\
+> **A new gravity model for link prediction In place networks（section 4）**：\
 需要考虑三个因素：network-level interactions, human mobility dynamics, geographic distance
 定义了多个predictor，研究link prediction问题。利用引力模型来重现human mobility dynamics，比较了静态和动态的gravity model（DynamicGravity），以及监督学习来确保预测准确率。
 
